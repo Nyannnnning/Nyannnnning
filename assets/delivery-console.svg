@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">Delivery evidence console</title>
+  <desc id="desc">Four transparent amber terminal signals show reviewed work sessions, flagship systems, commits, and markets.</desc>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242a30"/>
+      <stop offset="0.44" stop-color="#101418"/>
+      <stop offset="1" stop-color="#292f35"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#747c84"/>
+      <stop offset="0.18" stop-color="#f2f4f6"/>
+      <stop offset="0.45" stop-color="#8b939a"/>
+      <stop offset="0.7" stop-color="#eceff1"/>
+      <stop offset="1" stop-color="#646c74"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff7f1f" stop-opacity="0.12"/>
+      <stop offset="0.55" stop-color="#ffb84f" stop-opacity="0.76"/>
+      <stop offset="0.9" stop-color="#ffd17d" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ff9d37" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffb04a" opacity="0.055"/>
+    </pattern>
+    <pattern id="barTexture" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 6L7 -1M3 8L8 3" stroke="#ffd08a" stroke-width="0.65" opacity="0.17"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-200%" width="200%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="268" rx="10" fill="url(#shell)" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="250" rx="6" fill="url(#scan)" stroke="#454c53"/>
+  <path d="M10 50H1190" stroke="#4f565d"/>
+  <circle cx="31" cy="30" r="4" fill="#ffae45" filter="url(#glow)">
+    <animate attributeName="opacity" values=".45;1;.68;1;.45" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="47" y="35" fill="#c4c9cd" font-size="12" letter-spacing="2.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">DELIVERY EVIDENCE / LOCAL TRAJECTORY REVIEW</text>
+  <text x="1154" y="35" text-anchor="end" fill="#6f7880" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">SIGNAL: STABLE</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <g transform="translate(34 78)">
+      <text x="0" y="38" fill="#f2f3f4" font-size="39" font-weight="700">96</text>
+      <text x="0" y="65" fill="#929aa2" font-size="11" letter-spacing="1.5">REVIEWED SESSIONS</text>
+      <rect x="0" y="88" width="235" height="11" rx="5" fill="#2d3339" stroke="#4b5259"/>
+      <rect x="1" y="89" width="216" height="9" rx="4" fill="url(#signal)" opacity="0.85" filter="url(#glow)"/>
+      <rect x="1" y="89" width="216" height="9" rx="4" fill="url(#barTexture)"/>
+      <text x="0" y="124" fill="#ffb658" font-size="10">LOG / REVIEWED</text>
+    </g>
+    <g transform="translate(329 78)">
+      <text x="0" y="38" fill="#f2f3f4" font-size="39" font-weight="700">03</text>
+      <text x="0" y="65" fill="#929aa2" font-size="11" letter-spacing="1.5">FLAGSHIP SYSTEMS</text>
+      <rect x="0" y="88" width="235" height="11" rx="5" fill="#2d3339" stroke="#4b5259"/>
+      <rect x="1" y="89" width="176" height="9" rx="4" fill="url(#signal)" opacity="0.78" filter="url(#glow)"/>
+      <rect x="1" y="89" width="176" height="9" rx="4" fill="url(#barTexture)"/>
+      <text x="0" y="124" fill="#ffb658" font-size="10">OPS / IN MOTION</text>
+    </g>
+    <g transform="translate(624 78)">
+      <text x="0" y="38" fill="#f2f3f4" font-size="39" font-weight="700">220+</text>
+      <text x="0" y="65" fill="#929aa2" font-size="11" letter-spacing="1.5">CORE COMMITS</text>
+      <rect x="0" y="88" width="235" height="11" rx="5" fill="#2d3339" stroke="#4b5259"/>
+      <rect x="1" y="89" width="224" height="9" rx="4" fill="url(#signal)" opacity="0.92" filter="url(#glow)"/>
+      <rect x="1" y="89" width="224" height="9" rx="4" fill="url(#barTexture)"/>
+      <text x="0" y="124" fill="#ffb658" font-size="10">BUILD / TRACEABLE</text>
+    </g>
+    <g transform="translate(919 78)">
+      <text x="0" y="38" fill="#f2f3f4" font-size="39" font-weight="700">04</text>
+      <text x="0" y="65" fill="#929aa2" font-size="11" letter-spacing="1.5">MARKETS IN FLOW</text>
+      <rect x="0" y="88" width="235" height="11" rx="5" fill="#2d3339" stroke="#4b5259"/>
+      <rect x="1" y="89" width="194" height="9" rx="4" fill="url(#signal)" opacity="0.82" filter="url(#glow)"/>
+      <rect x="1" y="89" width="194" height="9" rx="4" fill="url(#barTexture)"/>
+      <text x="0" y="124" fill="#ffb658" font-size="10">FIELD / CONNECTED</text>
+    </g>
+  </g>
+
+  <path d="M302 70V236M597 70V236M892 70V236" stroke="#444b52"/>
+</svg>
