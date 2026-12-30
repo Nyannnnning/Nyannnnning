@@ -1,64 +1,22 @@
-<p align="center">
-  <img src="./assets/ning-fde-header.svg" width="100%" alt="Ning — FDE Team PM in Taipei" />
-</p>
+<img src="./assets/header.jpg" width="100%" alt="Ning Chen. Technology and geopolitics research, and AI agents that do real work.">
 
-<p align="center">
-  <a href="https://nyannnnning.github.io">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Nyannnnning?tab=repositories">Repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Nyannnnning/Kaggle-Titanic-Playground">Public experiment</a>
-</p>
+I am a senior engineer on an AI enablement team in Taipei. Before that, I was head of research for a geopolitics and technology channel with more than 350,000 subscribers.
 
-> I turn ambiguous field problems into aligned decisions, workable systems, and delivery that can be verified.
+[Website](https://nyannnnning.github.io) | [LinkedIn](https://www.linkedin.com/in/ning-chen-0bab26106)
 
-I am a **PM on an FDE team** in Taipei. My center of gravity is problem framing, product–engineering alignment, operating rhythm, and accountable delivery. When a project needs it, I also step into selected engineering gaps—browser automation, data integration, workflow recovery, and validation—to keep the work moving.
+### Research
 
-<p align="center">
-  <img src="./assets/delivery-console.svg" width="100%" alt="Delivery evidence: 96 reviewed sessions, 3 flagship systems, 220+ core commits, and 4 markets" />
-</p>
+U.S.-China trade and technology competition, chip export controls, advanced chip manufacturing, and AI hardware and software. My site has [an interactive map](https://nyannnnning.github.io/#research) of how export controls are enforced and evaded.
 
-## Selected field systems
+### AI agents at work
 
-| Field system | The problem | What I move forward |
-|:--|:--|:--|
-| **Competitor intelligence** | Fragmented visual market evidence | Requirements, evidence flow, exception handling, cross-market delivery |
-| **Exposure audit engine** | Repetitive app and site inspection | Attribution rules, automation boundaries, recovery paths, outcome checks |
-| **AI governance portal** | Scattered usage and cost signals | Governance requirements, source alignment, access boundaries, management visibility |
+- I built and run a daily intelligence platform with Claude and Codex. It covers 153 online gaming sites and tracks the law in 65 jurisdictions.
+- I design the checks an agent's work must pass before it ships: tests, a scan for secrets, review by a different company's model, and approval by a person.
+- I test open-weight models on local hardware, including Qwen and Mistral.
 
-## My delivery loop
+### Public code
 
-```text
-FIELD SIGNAL
-    ↓
-PROBLEM FRAME  →  PROTOTYPE  →  INTEGRATION  →  REVIEW  →  VERIFIED DELIVERY
-      context       shape         systems        owners          evidence
-```
+- [nyannnnning.github.io](https://github.com/Nyannnnning/Nyannnnning.github.io): my site, in plain HTML, CSS and JavaScript, with a real-time WebGL2 fluid simulation.
+- [Kaggle Titanic Playground](https://github.com/Nyannnnning/Kaggle-Titanic-Playground): an interpretable survival model that shows why each passenger got their prediction.
 
-- Frame the decision before choosing the tool.
-- Keep product, engineering, operations, and decision-makers in one delivery loop.
-- Treat evidence, exceptions, access boundaries, and ownership as product work.
-- Step into focused technical gaps without pretending to replace the engineering team.
-- Call work complete only when the result, logs, and persisted state agree.
-
-## Working surface
-
-| Product & field delivery | Selected hands-on engineering |
-|:--|:--|
-| Discovery · requirements · prioritization · stakeholder alignment · operating design · delivery verification | Python · Playwright · FastAPI · React · SQLite · DuckDB · OpenCV · vision workflows · Windows automation |
-
-## Public signal
-
-### [Kaggle Titanic Playground →](https://github.com/Nyannnnning/Kaggle-Titanic-Playground)
-
-An interpretable ML sandbox that treats each passenger as an entity rather than a CSV row—combining survival geometry, group structure, auditable rule mining, and explicit failed-experiment records. Current public-best tracked score: `0.80143`.
-
-Most production work remains private. What I publish is the reusable layer: sanitized decisions, system boundaries, delivery logic, and evidence—never operational data.
-
-<p align="center">
-  <sub>TAIPEI · UTC+8 &nbsp; / &nbsp; FIELD DELIVERY OVER THEATER</sub>
-</p>
-
-<!-- GitHub profile README -->
-
-<!-- profile-index-refresh -->
+My work projects are in private repositories. My research is my own and does not represent my employer.
